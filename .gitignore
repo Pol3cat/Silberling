@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Persönliche Xcode-Dateien
+xcuserdata/
+*.xcuserstate
+
+# Gebautes
+build/
+DerivedData/
+*.xcarchive
+*.app
+*.dmg
+*.zip
+
+# Niemals Musik hochladen
+*.flac
+*.mp3
+*.m4a
+*.wav
+*.aiff
+*.cue
+Silberling-Protokoll*.log
