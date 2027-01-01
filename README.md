@@ -58,4 +58,6 @@ Bitte nur CDs auslesen, bei denen du das darfst.
 
 Für den eigenen Code von Silberling gibt es keine Lizenz. Der Quelltext ist einsehbar. Wer ihn weitergeben, verändern oder in eigenen Projekten verwenden möchte, braucht vorher eine Erlaubnis.
 
+Für den eigenen Gebrauch darf Silberling verändert und zur Fehlersuche bei solchen Änderungen untersucht werden, soweit die LGPL das für LAME verlangt.
+
 Ausgenommen ist LAME unter `Silberling/Lame`. Dafür gilt die LGPL, und die Rechte, die sie einräumt, bleiben unberührt.
